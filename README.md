@@ -13,8 +13,8 @@
 
 | Component | URL | Purpose |
 | :--- | :--- | :--- |
-| **Landing / Marketing Site** | [rodrigopaz-dev.github.io/sfrealtorleads](https://github.io) | Public-facing product showcase and onboarding portal for realtors. |
-| **Core CRM Application** | [://onrender.com](https://://onrender.com) | Backend API and authenticated CRM dashboard for managing leads. |
+| **Landing / Marketing Site** | [SF Realtor Leads](https://sfleads.rodrigopazz.com) | Public-facing product showcase and onboarding portal for realtors. |
+| **Core CRM Application** | [SF Realtor Leads App](https://app.sfleads.rodrigopazz.com) | Backend API and authenticated CRM dashboard for managing leads. |
 
 > **Demo Credentials:** To explore the MVP dashboard without registering, use:
 > * **Username:** `user`
