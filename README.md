@@ -1,6 +1,6 @@
 # SF Realtor Leads
 
-![Status](https://shields.io)
+![Status](https://www.istockphoto.com/photos/green-check-mark)
 ![PHP](https://shields.io)
 ![Database](https://shields.io)
 ![Hosting](https://shields.io)
